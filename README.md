@@ -1,16 +1,15 @@
-## Hi there 👋
+# Seif Mohamed
 
-<!--
-**seifmohamed-dev/seifmohamed-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Information Technology student in Alexandria, Egypt, graduating in 2027. I build mobile apps with Flutter and Firebase, and I write Python.
 
-Here are some ideas to get you started:
+**Working with:** Flutter · Dart · Firebase / Cloud Firestore · Python · JavaScript · HTML/CSS · Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+**[HAYAH](https://github.com/Hayah-Project-Team/hayah_project)** — blood donation app built by a team of eight. I built the home screen, the donor data model and the Firestore service layer, merged through my own pull requests.
+
+**Graduation project** — indoor navigation for visually impaired users. Concept and documentation stage, team of 13.
+
+## Contact
+
+Email: seifmohamed.work3@gmail.com
