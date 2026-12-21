@@ -8,7 +8,9 @@ Information Technology student in Alexandria, Egypt, graduating in 2027. I build
 
 **[HAYAH](https://github.com/Hayah-Project-Team/hayah_project)** — blood donation app built by a team of eight. I built the home screen, the donor data model and the Firestore service layer, merged through my own pull requests.
 
-**Graduation project** — indoor navigation for visually impaired users. Concept and documentation stage, team of 13.
+**[DEEB Courses](https://seifmohamed5.github.io/deeb-team)** — free and paid course platform. I was team lead and built the front end in React, connected to the course API, deployed on GitHub Pages.
+
+Earlier work is on my other account: [github.com/seifmohamed5](https://github.com/seifmohamed5).
 
 ## Contact
 
